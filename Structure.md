@@ -7,7 +7,7 @@ If there is a need to change the method of selecting solutions or for experiment
 -----------------------------------------------------------------
 
 ### UML-diagram:
-http://www.plantuml.com/plantuml/uml/VLDVQ_em57rkFiK5Nohw4tvx5X54ji76Xkvjx25jhrqWVoIvsIRYTr_InHPBDKzDpZd9oJdfqX6tv9LafUJEmJCN-iWOX361Om19b2VuCg825Q1yIrRe-lq3kAtT-8yuweYhPXDfUDLy9JeCC9_43dV6Aj3u_QZ3gYunJ_84nLbKdXZZXIFBIuB6PIkUhwVm1lX3g2i7AoCbbYICdgyN2n1gBr6X9WSRhpKl94AwMXX1LwCs2bcMiMnotZ7V2Srb2uvP18_duqy1K9uuOO_tVmgN2tStbBTFg8oFJckaRMaivZr2AiDusdlA1qu9UTutEoUmeJSjvp7BrFFBdeJYSdMGGbTeu_LJZbswbzJNW-LALCFCNZyFl134gKjx1BqB94U3XMUjQlYLT3sd3ATmxU4aEwB-NEigkMhTftaYRKpX7LtX06EjbTciLRBuky2_HHV4CgYyahy0
+http://www.plantuml.com/plantuml/uml/bLJ1RXf133qpNs4f5wAGIEcnYg8eA6ghfcqKLksXgYhlhe4finuqumr5Y7_lUfai2e5Kp0dFUy_FOxo-YO91wigPmc6Cy0Kjhuo1vfp1gW755cjuyhQ4ge7w8mcM9pz_0OP9FDqGJxR4OPl4UIpRNuaEUvZtTanZ7ofWMdpYvfOBwYTvWZHIvTeOnehY70i2l-3VjfexgeWrbMSukMqFhDI3lH1WXA-N6cLJYaqO2EWlgYg27oiGlQjL744yp8FFcuGH594f2XJ8a9EodgY4VDdS4em3LhJmONO1RMuFTQINoA15AfmH83UUGgmkZQdojezkcxr9GrosHPkrHiPW7YLW8HjE9xcw6q2soLX667hdgD3KLtVNrz0r9C9ZpOov8z1_CPqC9iI-8jFhcTxPSyR-s3Aw3Zmr2gwUxTSDKDM2GZkyom6yl7ZtXl9jXzBNMkc4P5JuGFqTGfexNykybjTWfgFpeSsSm9Qk0wtijKaZ_NfYBhxDnLReXajdkQIW7KcjtJRyl-g7PS3Abll5XzNPwE6PTOJdVSsJOvs-MowbPYPtv0DlqRaVP2TJESRkinTd-KYhhA4E5RHZI-5mOtO_Yu-OMq7P3la9xCnD6eIzAwNNgGxieUxpIgCxW4EhAPNJDEkEorHLLtwA4-dHvtMK0nmmYJNIiYdCf5rdZSDcfOcVluTiQcDgW8swVKfOJ8bXwMjO80iWpDf_GLVQ7ohamfZkWUTTERhauVnwsztEKsyLDJV4PLsvVm00
 
 ---------------------------------------------------------------
 
