@@ -1,4 +1,4 @@
 Welcome to the GeneticFramework wiki!
 
 
-It has the ambition to contain the what, why and how of this project. 
+It has the ambition to contain answers to the what, why and how questions of this project. 
